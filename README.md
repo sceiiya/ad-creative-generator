@@ -1,6 +1,6 @@
 # Ad Creative Generator
 
-An installable, platform independent skill for creating ad images, GIFs, and videos from a brief, brand assets, and optional references. The the example publishing system slot table is included. The workflow also works for other websites when you provide their placement dimensions.
+An installable, platform independent skill for creating ad images, GIFs, and videos from a brief, brand assets, and optional references. An example slot table is included. The workflow also works for other websites when you provide their placement dimensions.
 
 ## Install
 
@@ -13,4 +13,6 @@ Media generation depends on the image and video tools available in each product.
 
 ## Example request
 
-Create a campaign for our homepage horizontal strip, article card, and sticky rail. Use these brand files and reference images. Make two concepts, each with a desktop still and a short looping motion version. Use the destination URL I provide. Keep all text legible on mobile.
+`Ad 300x250 from this reference` is enough to start. The skill will confirm the exact size before generating.
+
+For more control, try `Ads 970x121 and 300x600 only. Make a still and looping GIF from these references.` The skill will produce only the confirmed sizes. You can also request a named slot, such as `Ad for article card`, then approve or change its suggested dimensions.

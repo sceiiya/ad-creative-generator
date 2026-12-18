@@ -1,15 +1,19 @@
 ---
 name: ad-creative-generator
-description: Create original advertising images, GIFs, and videos sized for a website's ad slots from a brief or visual references. Use when producing or adapting ad creatives for the example publishing system or another site with known placements.
+description: Create original advertising images, GIFs, and videos sized for website ad slots from a brief, dimensions, or visual references.
 ---
 
-# Ad creative producer
+# Ad Creative Generator
 
 Produce a usable creative for each requested slot. Start with the advertiser, offer, destination, audience, brand assets, required wording, output format, and the target site's actual slot sizes. If the user supplies screenshots or media, inspect them and identify the desired palette, composition, pacing, typography, and placement. Treat them as inspiration. Reproduce protected logos, characters, artwork, or an entire reference composition only when the user supplies it as owned or licensed material.
 
 ## Slot planning
 
 For the included example profile, read [references/slot-profile.md](references/slot-profile.md). For any other site, inspect its slot specification or ask for dimensions. Match the precise ratio accepted by each slot. Make separate compositions for distinct ratios. Keep critical text and logos within a safe inner area and preview at the size readers will see. Prepare desktop and mobile variants when placement or readability changes.
+
+Before generating media for a new request, show the exact width and height for each planned asset and ask the user to confirm or edit the size list. Do this even when a slot name implies a default size. If the user supplies custom dimensions, use only those sizes. If no dimensions are supplied, suggest the sizes from the requested site's profile and wait for confirmation. A confirmation applies to that batch, so do not ask again while making its variants. If the user changes sizes, reconfirm the revised list.
+
+Recognize short requests such as `Ad 300x250 from this image`, `Ads 970x121, 300x600 · GIF · use this logo`, or `Ad for article card · two versions`. Treat `x`, `×`, and `by` as dimension separators. Infer the remaining creative direction from attached references and the conversation. Ask only for details that are needed to make a usable creative.
 
 ## Create
 
