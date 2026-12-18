@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ad Creative Generator"
+  short_description: "Create ads sized to real website slots"
+  default_prompt: "Use $ad-creative-generator to make ad creatives for these slots and references."
